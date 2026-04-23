@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil | Fellicia Arsilova 🤠🚀</title>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Fredoka:wght@400;600&family=Modak&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pixar-blue: #0071BC;
+            --woody-yellow: #FFD700;
+            --toy-red: #E31837;
+            --buzz-green: #7FFF00;
+            --alien-green: #9ef01a;
+        }
+
+        body {
+            font-family: 'Fredoka', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            color: #222;
+            background-color: #000;
+        }
+
+        .bg-animated {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: url('https://i.pinimg.com/1200x/1b/d3/a2/1bd3a2d351e0a1fb8c30887e92bb477f.jpg');
+            background-size: cover;
+            background-position: center;
+            animation: bgZoom 20s linear infinite alternate;
+        }
+
+        @keyframes bgZoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
+        .toy-sticker {
+            position: fixed;
+            z-index: 1001;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+            object-fit: cover;
+            pointer-events: none;
+        }
+
+        .sticker-1 { top: 10%; left: 3%; animation: floatToy 4s ease-in-out infinite; }
+        .sticker-2 { top: 20%; right: 4%; animation: floatToy 5s ease-in-out infinite reverse; }
+        .sticker-3 { bottom: 15%; left: 5%; animation: bounceToy 3s ease-in-out infinite; }
+        .sticker-4 { bottom: 10%; right: 6%; animation: bounceToy 4s ease-in-out infinite reverse; }
+
+        @keyframes floatToy {
+            0%, 100% { transform: translateY(0) rotate(-10deg); }
+            50% { transform: translateY(-30px) rotate(10deg); }
+        }
+
+        @keyframes bounceToy {
+            0%, 100% { transform: scale(1) translateY(0); }
+            50% { transform: scale(1.1) translateY(-20px); }
+        }
+
+        header {
+            background: linear-gradient(135deg, rgba(0, 113, 188, 0.9), rgba(227, 24, 55, 0.9));
+            color: var(--woody-yellow);
+            text-align: center;
+            padding: 70px 20px;
+            border-bottom: 15px solid var(--woody-yellow);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-family: 'Modak', cursive;
+            margin: 0;
+            font-size: 5em;
+            letter-spacing: 5px;
+            text-shadow: 8px 8px 0px #000;
+            -webkit-text-stroke: 2px #fff;
+        }
+
+        nav {
+            background-color: var(--woody-yellow);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: var(--pixar-blue);
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: var(--pixar-blue);
+            color: white;
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 60px auto;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 50px;
+            border-radius: 60px;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+            border: 12px solid var(--pixar-blue);
+            position: relative;
+            background-image: linear-gradient(var(--woody-yellow) 1px, transparent 1px),
+                              linear-gradient(90deg, var(--woody-yellow) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-color: rgba(255,255,255,0.98);
+        }
+
+        .profile-photo {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-photo img {
+            width: 240px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 12px solid var(--toy-red);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            animation: pulseProfile 3s infinite;
+        }
+
+        @keyframes pulseProfile {
+            0%, 100% { transform: scale(1); border-color: var(--toy-red); }
+            50% { transform: scale(1.05); border-color: var(--buzz-green); }
+        }
+
+        .content-text h2 {
+            font-family: 'Luckiest Guy', cursive;
+            color: white;
+            background: var(--pixar-blue);
+            display: inline-block;
+            padding: 10px 30px;
+            border-radius: 0 50px 50px 0;
+            margin-left: -62px;
+            font-size: 2.2em;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .content-text p {
+            font-size: 1.3em;
+            line-height: 1.8;
+            background: white;
+            padding: 30px;
+            border-radius: 30px;
+            border: 5px solid var(--woody-yellow);
+            margin: 20px 0;
+        }
+
+        .andy-stamp {
+            position: absolute;
+            bottom: 40px;
+            right: 60px;
+            font-family: 'Modak', cursive;
+            font-size: 5em;
+            color: #1a2a6c;
+            opacity: 0.1;
+            transform: rotate(-20deg);
+        }
+
+        footer {
+            background-color: var(--pixar-blue);
+            color: white;
+            text-align: center;
+            padding: 60px;
+            border-top: 20px solid var(--toy-red);
+        }
+
+        @media (max-width: 768px) {
+            .toy-sticker { width: 70px; height: 70px; }
+            header h1 { font-size: 3em; }
+            .container { width: 92%; padding: 25px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="bg-animated"></div>
+
+<img src="https://i.pinimg.com/736x/c6/b1/3a/c6b13a8288c9218b0e1a5753d3b3d910.jpg" class="toy-sticker sticker-1">
+<img src="https://i.pinimg.com/736x/1c/c1/c3/1cc1c3733acf0856497e19ad99bc0d37.jpg" class="toy-sticker sticker-2">
+<img src="https://i.pinimg.com/1200x/d5/ea/c9/d5eac955c07aec414e6d62bb72d90ed7.jpg" class="toy-sticker sticker-3">
+<img src="https://i.pinimg.com/1200x/b4/de/14/b4de142ecd12c0fcfa7e122849036fa4.jpg" class="toy-sticker sticker-4">
+
+<header>
+    <h1>FELLICIA ARSILOVA</h1>
+    <p style="font-family: 'Luckiest Guy'; letter-spacing: 3px;">🌟 "TO INFINITY AND BEYOND!" 🚀</p>
+</header>
+
+<nav>
+    <a href="index.html">🏠 HOME</a>
+    <a href="profil.html">🤠 PROFIL</a>
+    <a href="video.html">🎬 VIDEO</a>
+    <a href="project.html">🚀 PROJECT</a>
+</nav>
+
+<div class="container">
+    <div class="profile-photo">
+        <img src="https://lh3.googleusercontent.com/d/1_YsHEp9tvgzrm_SbzAQPFyYQkLcoAp8Z" alt="Foto Profil Fellicia Arsilova">
+        
+        <div style="font-family: 'Modak'; color: var(--toy-red); font-size: 2.5em; margin-top: 20px; text-shadow: 2px 2px #ffd700;">
+            THE CHOSEN ONE! 🪐
+        </div>
+    </div>
+
+    <div class="content-text">
+        <h2>PROFIL SINGKAT 🚀</h2>
+        <p><b>Fellicia Arsilova Queensha</b>, siswi hebat kelas 9 Al Araf di <b>SMPIT Al Haraki</b>. Siap berpetualang dan meraih cita-cita setinggi langit!</p>
+
+        <h2>TENTANG SAYA 🧸</h2>
+        <p>Aku seorang anak remaja yang berumur 15 tahun yang bersekolah di SMPIT Al Haraki. Aku mempunyai adik yang umurnya tidak terlalu jauh denganku. Aku adalah orang yang mempunyai perasaan sensitif terhadap hal-hal kecil. Aku sangat suka mendengarkan cerita orang dan ingin mempunyai banyak teman yang percaya terhadap aku.</p>
+
+        <h2>MINAT & BAKAT 💃</h2>
+        <p>Hobiku selama ini adalah hal-hal yang bersifat kesenian ataupun kreativitas, contohnya bermain musik dan tari tradisional. Salah satu kelebihan dari diriku yaitu tari tradisional, aku sudah mengikuti les atau ekstrakurikuler tari sejak kelas 5 SD. Tari membuat aku lebih tenang dan senang, apalagi kalau ditawarkan mengikuti lomba tari tradisional.</p>
+
+        <h2>CITA-CITA ✨</h2>
+        <p>Aku bercita-cita menjadi psikolog atau pramugari maskapai luar negeri. Sebagai orang yang suka mendengarkan keluh kesah orang lain, aku ingin bisa memberi saran yang baik tanpa melukai hati mereka. Harapanku semoga semua impianku tergapai, aku bisa menjadi pribadi yang lebih baik, dan menemukan teman-teman yang tulus.</p>
+        
+        <h2>PESAN KELAS IX 🎓</h2>
+        <p style="background: var(--buzz-green); color: #000; font-weight: bold; border: 5px solid var(--pixar-blue); text-align: center;">
+            "Terima kasih Al Haraki untuk 3 tahun yang penuh keajaiban dan kenangan indah. Semoga pertemanan Goldstern bisa bertahan selamanya. You've got a friend in me, always!"
+        </p>
+    </div>
+
+    <div class="andy-stamp">ANDY</div>
+</div>
+
+<footer>
+    <p><b>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Fellicia@2026</b></p>
+    <p>🚀 Yee-haw! Petualangan Baru Dimulai! 🌵</p>
+</footer>
+
+</body>
+</html>
